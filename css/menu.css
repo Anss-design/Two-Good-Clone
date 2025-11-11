@@ -1,0 +1,232 @@
+#menu-container {
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    position: fixed;
+    z-index: 10000;
+    top: -100%;
+    transition: all ease-in-out 0.8s;
+    opacity: 0;
+    visibility: hidden;
+    display: flex;
+    align-items: flex-end;
+    padding: 1.5rem; /* Using rem for padding */
+    justify-content: space-between;
+    /* flex-direction: column; */
+    color: white;
+}
+#menu-container img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin-top: 1.5rem; /* Using rem for margin */
+    margin-left: 1.5rem; /* Using rem for margin */
+}
+.first-container-menu {
+    display: flex;
+    justify-content: space-between;
+    width: 60%;
+}
+.menu-contact {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+}
+.contact-niffty {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+}
+.started-contact {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+}
+.menu-pages {
+    font-size: 2.3vw; /* Keeping vw for large headings */
+    text-align: right;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+.menu-contact a,
+.contact-niffty a,
+.started-contact a {
+    text-decoration: none;
+    font-family: helve5;
+    font-size: 0.8rem; /* Using rem for font size */
+    color: white;
+    text-transform: uppercase;
+    transition: all ease-in-out 0.2s;
+}
+.menu-pages a {
+    text-decoration: none;
+    color: white;
+
+}
+.menu-contact a:hover,
+.contact-niffty a:hover,
+.started-contact a:hover {
+    color: rgba(151, 150, 150, 0.76);
+}
+.menu-contact h4,
+.contact-niffty h4,
+.started-contact h4 {
+    padding-bottom: 1.5rem; /* Using rem for padding */
+    font-family: helve5;
+    font-size: 1rem; /* Using rem for font size */
+    color: rgba(151, 150, 150, 0.76);
+}
+.menu-pages h4 a {
+    color: white;
+    padding-bottom: 2vw;
+}
+.menu-pages {
+    position: relative;
+    top: 4%;
+}
+.menu-pages h2 {
+    position: relative;
+}
+.menu-pages a {
+    text-decoration: none;
+    color: white;
+    position: relative;
+    padding-bottom: 5px;
+}
+.menu-pages a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 16px;
+    background-image: url('./header-animation.svg');
+    /* Use the correct path */
+    background-repeat: no-repeat;
+    background-size: contain;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+}
+.menu-pages a:hover::after {
+    opacity: 1;
+}
+.menu-pages h2 a {
+    font-size: 3vw; /* Keeping vw for large headings */
+}
+/* Media Queries */
+@media (max-width: 900px) {
+    /* Tablet breakpoint */
+    #menu-container {
+        padding: 1.5rem;
+    }
+
+    #menu-container img {
+        margin-top: 1.5rem;
+        margin-left: 1.5rem;
+    }
+
+    .first-container-menu {
+        width: 80%;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .menu-contact,
+    .contact-niffty,
+    .started-contact {
+        margin-bottom: 1.5rem;
+        align-items: center;
+    }
+
+    .menu-contact h4,
+    .contact-niffty h4,
+    .started-contact h4 {
+        padding-bottom: 1rem;
+        font-size: 1.2rem;
+    }
+
+    .menu-contact a,
+    .contact-niffty a,
+    .started-contact a {
+        font-size: 0.9rem;
+    }
+
+    .menu-pages {
+        font-size: 4vw;
+        text-align: center;
+    }
+
+    .menu-pages h2 a {
+        font-size: 6vw;
+    }
+}
+
+@media (max-width: 600px) {
+    /* Mobile breakpoint (existing, but refined) */
+    #menu-container {
+        padding: 2vw;
+        flex-direction: column-reverse;
+        align-items: center; /* Changed from flex-end to center */
+        justify-content: space-evenly; /* Adjusted for better spacing */
+    }
+
+    #menu-container img {
+        margin-top: 2vw;
+        margin-left: 2vw;
+    }
+
+    .first-container-menu {
+        display: flex;
+        flex-direction: column; /* Changed to column for mobile */
+        justify-content: space-between;
+        width: 90%; /* Adjusted width */
+        align-items: center; /* Centered for mobile */
+        margin-bottom: 5vw; /* Added margin */
+    }
+
+    .menu-contact,
+    .contact-niffty,
+    .started-contact {
+        margin-bottom: 5vw; /* Added margin */
+        align-items: center; /* Centered for mobile */
+    }
+
+    .menu-contact h4,
+    .contact-niffty h4,
+    .started-contact h4 {
+        padding-bottom: 2vw;
+        font-size: 4vw;
+    }
+
+    .menu-contact a,
+    .contact-niffty a,
+    .started-contact a {
+        font-size: 3.5vw;
+    }
+
+    .menu-pages {
+        font-size: 2.3vw;
+        text-align: center; /* Centered for mobile */
+        top: auto; /* Removed fixed top positioning */
+        position: static; /* Changed to static for flow */
+        margin-top: 5vw; /* Added margin */
+    }
+
+    .menu-pages h2 {
+        position: static;
+    }
+
+    .menu-pages h2 a {
+        font-size: 10vw; /* Adjusted font size for mobile */
+        padding-right: 0; /* Removed padding */
+    }
+
+    .menu-pages a {
+        padding-bottom: 5px;
+    }
+
+    .menu-pages a:hover::after {
+        opacity: 0;
+    }
+}

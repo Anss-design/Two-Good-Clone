@@ -1,0 +1,126 @@
+#page-4 {
+    min-height: 100vh;
+    width: 100%;
+    /* background-color: red; */
+    margin-top: 6rem; /* Using rem for margin */
+    padding: 0rem 1.4rem; /* Using rem for padding */
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.page4-headings{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    border-bottom: 1px solid black;
+    margin-top: 2rem; /* Using rem for margin */
+    margin-bottom: 2rem; /* Using rem for margin */
+    padding-bottom: 0.5rem; /* Using rem for padding */
+    text-transform: uppercase;
+}
+
+.page4-headings h5 {
+    font-family: helve5;
+    font-weight: 200;
+    font-size: 1.1rem; /* Using rem for font size */
+}
+
+.page4-bottom {
+    margin-top: 4rem; /* Using rem for margin */
+}
+
+.page4-bottom .page4-btn {
+    background-color: black;
+    color: white;
+    padding: 1rem 2rem; /* Using rem for padding */
+    border-radius: 1.25rem; /* Using rem for border-radius */
+    text-transform: uppercase;
+    font-family: helve5;
+    font-weight: 200;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 3rem; /* Using rem for margin */
+}
+
+.page4-bottom .page4-btn:hover {
+    color: rgb(211, 209, 209);
+}
+
+.page4-bottom p {
+    font-family: helve4;
+    text-align: center;
+    margin-top: 1.5rem; /* Using rem for margin */
+    font-size: 1rem; /* Using rem for font size */
+}
+
+/* Media Queries */
+@media (max-width: 900px) {
+    /* Tablet breakpoint */
+    #page-4 {
+        margin-top: 4rem;
+        padding: 0rem 2rem;
+    }
+
+    .page4-headings {
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+        padding-bottom: 0.8rem;
+    }
+
+    .page4-headings h5 {
+        font-size: 1.2rem;
+    }
+
+    .page4-bottom {
+        margin-top: 3rem;
+    }
+
+    .page4-bottom .page4-btn {
+        padding: 1.2rem 2.5rem;
+        border-radius: 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+    .page4-bottom p {
+        font-size: 1.1rem;
+        margin-top: 1rem;
+    }
+}
+
+@media (max-width: 600px) {
+    /* Mobile breakpoint (existing, but refined) */
+    .page4-headings h5 {
+        font-family: helve5;
+        font-weight: 200;
+        font-size: 2.7vw;
+    }
+
+    .page4-bottom {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .page4-bottom .page4-btn {
+        color: white;
+        padding: 3.5vw 4.5vw;
+        border-radius: 5vw;
+        text-transform: uppercase;
+        font-family: helve5;
+        font-weight: 200;
+        border: none;
+        cursor: pointer;
+        margin-bottom: 5vw; /* Added this to be consistent with desktop styles */
+    }
+
+    .page4-bottom p {
+        font-family: helve4;
+        text-align: center;
+        margin-top: 1.5vw;
+    }
+}

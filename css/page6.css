@@ -1,0 +1,385 @@
+#page-6 {
+    width: 100%;
+    min-height: 100vh;
+    padding: 0rem 1.4rem; /* Using rem for padding */
+
+    /* background-color: #000; */
+}
+
+.page6-heading {
+    width: 100%;
+    height: 50%;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.76);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.page6-heading input {
+    width: 95%;
+    padding: 1rem 0; /* Using rem for padding */
+    border: none;
+    background-color: transparent;
+    font-size: 3vw; /* Keeping vw for input font size */
+}
+
+.page6-heading input::placeholder {
+    font-size: 3vw; /* Keeping vw for placeholder font size */
+    font-weight: 100;
+    color: black;
+    text-transform: uppercase;
+}
+
+.page6-heading p i {
+    font-size: 3vw; /* Keeping vw for icon font size */
+    font-weight: 100;
+    color: black;
+}
+
+.arrow-last {
+    display: none;
+}
+
+.page6-heading p:hover {
+    cursor: pointer;
+}
+
+.page6-heading input:focus~.arrow-last {
+    display: block;
+}
+
+.page6-heading input:focus~.arrow-first {
+    display: none;
+}
+
+.page6-heading input:focus {
+    outline: none;
+}
+
+.page6-heading input:focus::placeholder {
+    color: transparent;
+}
+
+.page6-content {
+    width: 100%;
+    min-height: 65vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.page6-content-left {
+    width: 30%;
+    /* height: 100%; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: left;
+    gap: 0.5rem; /* Using rem for gap */
+}
+
+.page6-content-left h4 {
+    font-size: 0.9rem; /* Using rem for font size */
+    font-weight: 100;
+    color: rgba(0, 0, 0, 0.589);
+    text-transform: uppercase;
+    font-family: helve4;
+    margin-bottom: 1rem; /* Using rem for margin */
+}
+
+.page6-content-left a {
+    text-decoration: none;
+    font-size: 0.75rem; /* Using rem for font size */
+    font-weight: 200;
+    color: black;
+    text-transform: uppercase;
+    font-family: helve4;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.page6-content-left a:hover {
+    color: rgba(0, 0, 0, 0.589);
+}
+
+
+.page6-content-center {
+    width: 30%;
+    /* height: 100%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.page6-content-center img {
+    width: 50%;
+    height: 50%;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+.page6-content-center img:hover {
+    transform: scale(1.1);
+}
+
+
+.page6-content-right {
+    width: 30%;
+    /* height: 100%; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: right;
+    gap: 0.5rem; /* Using rem for gap */
+}
+
+.page6-content-right h4 {
+    font-size: 0.9rem; /* Using rem for font size */
+    font-family: helve4;
+    font-weight: 100;
+    color: rgba(0, 0, 0, 0.589);
+    text-transform: uppercase;
+    margin-bottom: 1rem; /* Using rem for margin */
+}
+
+.page6-content-right a {
+    text-decoration: none;
+    font-size: 0.75rem; /* Using rem for font size */
+    font-weight: 200;
+    color: black;
+    text-transform: uppercase;
+    font-family: helve4;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.page6-content-right a:hover {
+    color: rgba(0, 0, 0, 0.589);
+}
+
+.page6-bottom {
+    width: 100%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.copy-right {
+    width: 40%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: -1.5rem; /* Using rem for margin */
+}
+
+
+.copy-right p {
+    font-size: 0.8rem; /* Using rem for font size */
+    font-weight: 200;
+    color: rgba(0, 0, 0, 0.589);
+    font-family: helve5;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+
+.page6-bottom>p {
+    margin-top: 2rem; /* Using rem for margin */
+    width: 60%;
+    font-size: 0.8rem; /* Using rem for font size */
+    font-weight: 200;
+    color: black;
+    font-family: helve4;
+    line-height: 1.5; /* Keeping unitless for line-height */
+    text-align: center;
+}
+
+.page6-circle {
+    width: 10%;
+    height: 10%;
+    color: black;
+    /* background-color: red; */
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+/* Media Queries */
+@media (max-width: 900px) {
+    /* Tablet breakpoint */
+    .page6-heading input {
+        padding: 0.8rem 0;
+        font-size: 4vw;
+    }
+
+    .page6-heading input::placeholder {
+        font-size: 4vw;
+    }
+
+    .page6-heading p i {
+        font-size: 4vw;
+    }
+
+    .page6-content {
+        flex-direction: column;
+        min-height: auto; /* Allow content to dictate height */
+        padding-top: 4rem; /* Adjust padding */
+    }
+
+    .page6-content-left,
+    .page6-content-right {
+        width: 80%; /* Adjust width */
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+
+    .page6-content-left h4,
+    .page6-content-right h4 {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .page6-content-left a,
+    .page6-content-right a {
+        font-size: 0.9rem;
+    }
+
+    .page6-content-center {
+        width: 50%; /* Adjust width */
+        margin-bottom: 2rem;
+    }
+
+    .page6-bottom {
+        height: auto; /* Allow content to dictate height */
+        padding-top: 2rem;
+    }
+
+    .copy-right {
+        width: 80%;
+        flex-direction: column;
+        gap: 0.5rem;
+        margin-top: 0;
+    }
+
+    .copy-right p {
+        font-size: 0.9rem;
+    }
+
+    .page6-bottom > p {
+        width: 90%;
+        font-size: 0.9rem;
+        margin-top: 1.5rem;
+    }
+}
+
+@media (max-width: 600px) {
+    /* Mobile breakpoint (existing, but refined) */
+    .page6-heading {
+        width: 100%;
+        height: 100%;
+    }
+
+    .page6-heading input {
+        width: 95%;
+        padding: 1vw 0;
+        font-size: 6vw;
+        min-height: 15vh;
+    }
+
+    .page6-heading input::placeholder {
+        font-size: 6vw;
+        white-space: normal;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+
+    .page6-heading p i {
+        font-size: 7vw;
+    }
+
+    .page6-content {
+        width: 100%;
+        min-height: 60vh;
+        flex-direction: column; /* Changed to column for mobile */
+        justify-content: space-between;
+        align-items: center; /* Changed from flex-start to center */
+        position: relative;
+        padding: 10vh 3vw 0vh 3vw; /* Adjusted padding */
+    }
+
+    .page6-content-left {
+        width: 90%; /* Adjusted width */
+        align-items: center; /* Centered for mobile */
+        gap: 2vw; /* Adjusted gap */
+        margin-bottom: 5vw; /* Added margin */
+    }
+
+    .page6-content-left h4 {
+        font-size: 4vw;
+        margin-bottom: 3vw;
+    }
+
+    .page6-content-left a {
+        font-size: 3.5vw;
+        text-align: center; /* Centered text */
+    }
+
+    .page6-content-center {
+        width: 60%; /* Adjusted width */
+        position: static; /* Removed absolute positioning */
+        top: auto;
+        left: auto;
+        margin-bottom: 5vw; /* Added margin */
+    }
+
+    .page6-content-center img {
+        width: 70%; /* Adjusted image size */
+        height: auto;
+    }
+
+    .page6-content-right {
+        width: 90%; /* Adjusted width */
+        align-items: center; /* Centered for mobile */
+        text-align: center; /* Centered text */
+        gap: 2vw; /* Adjusted gap */
+        margin-bottom: 5vw; /* Added margin */
+    }
+
+    .page6-content-right h4 {
+        font-size: 4vw;
+        margin-bottom: 3vw;
+        text-align: center; /* Centered text */
+    }
+
+    .page6-content-right a {
+        font-size: 3.5vw;
+        text-align: center; /* Centered text */
+    }
+
+    .page6-bottom {
+        width: 100%;
+        min-height: 50%;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: 5vw; /* Adjusted padding */
+    }
+
+    .copy-right {
+        width: 100%;
+        flex-direction: column;
+        gap: 2vw;
+        margin-top: 0;
+    }
+
+    .copy-right p {
+        font-size: 3vw;
+    }
+
+    .page6-bottom>p {
+        margin-top: 4vw;
+        width: 90%; /* Adjusted width */
+        font-size: 3vw;
+        line-height: 1.4;
+    }
+}

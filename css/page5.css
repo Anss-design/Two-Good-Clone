@@ -1,0 +1,183 @@
+#page-5 {
+    min-height: 100vh;
+    width: 100%;
+    /* background-color: red; */
+    margin-top: 6rem; /* Using rem for margin */
+    margin-bottom: 6rem; /* Using rem for margin */
+    padding: 0rem 1.4rem; /* Using rem for padding */
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+
+.page5-content {
+    width: 30%; /* Adjusted width for flexibility */
+    min-height: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-right: 2rem; /* Using rem for margin */
+}
+
+.page5-content h4 {
+    font-size: 1.5rem; /* Using rem for font size */
+    margin-bottom: 1.5rem; /* Using rem for margin */
+}
+
+.page5-content p {
+    margin-bottom: 1.5rem; /* Using rem for margin */
+    font-size: 1rem; /* Using rem for font size */
+    font-weight: 100;
+    font-family: helve4;
+    line-height: 1.5rem; /* Using rem for line-height */
+}
+
+.page5-images {
+    display: flex;
+    justify-content: space-evenly;
+    width: 65%; /* Adjusted width for flexibility */
+}
+
+.page5-img {
+    width: 48%; /* Adjusted width for flexibility */
+    height: 100%;
+    overflow: hidden;
+}
+
+.page5-img img {
+    scale: 1.2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.page5-btn {
+    font-family: helve5;
+    font-size: 0.9rem; /* Using rem for font size */
+    font-weight: 100;
+    padding-bottom: 0.5rem; /* Using rem for padding */
+    border: none;
+    position: relative;
+    cursor: pointer;
+    color: rgba(0, 0, 0, 0.76);
+    background-color: transparent;
+    text-transform: uppercase;
+    word-spacing: 0.2rem; /* Using rem for word-spacing */
+}
+
+.page5-btn::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 1px;
+    bottom: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.76);
+    transition: width 0.3s ease;
+}
+
+.page5-btn:hover::after {
+    width: 100%;
+}
+
+/* Media Queries */
+@media (max-width: 900px) {
+    /* Tablet breakpoint */
+    #page-5 {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 4rem;
+        margin-bottom: 4rem;
+        padding: 0rem 2rem;
+    }
+
+    .page5-content {
+        width: 90%;
+        margin-right: 0;
+        margin-bottom: 2rem;
+        align-items: center;
+        text-align: center;
+    }
+
+    .page5-content h4 {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+    }
+
+    .page5-content p {
+        font-size: 1.1rem;
+        line-height: 1.8rem;
+        margin-bottom: 1rem;
+    }
+
+    .page5-images {
+        width: 100%;
+    }
+
+    .page5-img {
+        width: 48%;
+    }
+
+    .page5-btn {
+        font-size: 1rem;
+        padding-bottom: 0.6rem;
+    }
+}
+
+@media (max-width: 600px) {
+    /* Mobile breakpoint (existing, but refined) */
+    #page-5 {
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center; /* Changed from flex-start to center */
+        justify-content: space-evenly;
+        min-height: 60vh;
+        margin-top: 5vw; /* Using vw for margin */
+        margin-bottom: 5vw; /* Using vw for margin */
+        padding: 0vw 1.4vw; /* Using vw for padding */
+    }
+
+    .page5-images {
+        display: flex;
+        justify-content: space-evenly;
+        width: 100%; /* Ensure it takes full width */
+    }
+
+    .page5-img {
+        width: 45%;
+        overflow: hidden;
+    }
+
+    .page5-content {
+        width: 90%;
+        min-height: 40%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center; /* Changed from flex-start to center */
+        margin-left: 0; /* Removed fixed margin */
+        text-align: center; /* Added to center text */
+    }
+
+    .page5-content h4 {
+        font-size: 5.7vw;
+        margin: 4vw 0;
+    }
+
+    .page5-content p {
+        margin-bottom: 4vw;
+        font-size: 4vw;
+        font-weight: 100;
+        font-family: helve4;
+        line-height: 5vw;
+    }
+
+    .page5-btn {
+        font-size: 3.4vw;
+        padding-bottom: 0.5vw;
+        word-spacing: 0.2vw;
+        margin-bottom: 6vw;
+    }
+}
